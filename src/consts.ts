@@ -5,7 +5,7 @@ export const ANIMATED_BACKGROUND = false;
 export const SITE: Site = {
   NAME: "Ahmed Mujtaba Chang",
   EMAIL: "mujtabachang@gmail.com",
-  NUM_POSTS_ON_HOMEPAGE: 0,
+  NUM_POSTS_ON_HOMEPAGE: 1,
   NUM_PROJECTS_ON_HOMEPAGE: 2,
 };
 
